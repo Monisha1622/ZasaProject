@@ -1,0 +1,384 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - region "Notifications alt+T"
+  - generic [ref=e3]:
+    - generic [ref=e9]:
+      - link "Saza Logo" [ref=e11] [cursor=pointer]:
+        - /url: /
+        - img "Saza Logo" [ref=e12]
+      - navigation [ref=e14]:
+        - generic [ref=e15]:
+          - button "Dashboards" [ref=e16] [cursor=pointer]:
+            - img [ref=e17]
+            - generic [ref=e19]: Dashboards
+            - img [ref=e20]
+          - generic:
+            - button "Management Dashboard" [ref=e22] [cursor=pointer]: Management Dashboard
+            - button "Manager Dashboard" [ref=e24] [cursor=pointer]: Manager Dashboard
+            - button "Main Store Dashboard" [ref=e26] [cursor=pointer]: Main Store Dashboard
+            - button "School Store Dashboard" [ref=e28] [cursor=pointer]: School Store Dashboard
+            - button "Customer Support Dashboard" [ref=e30] [cursor=pointer]: Customer Support Dashboard
+        - generic [ref=e32]:
+          - button "Product Management" [ref=e33] [cursor=pointer]:
+            - img [ref=e34]
+            - generic [ref=e36]: Product Management
+            - img [ref=e37]
+          - generic [ref=e39]:
+            - button "Product" [ref=e40] [cursor=pointer]: Product
+            - button "Product Kit" [ref=e42] [cursor=pointer]: Product Kit
+            - button "Product Import" [ref=e44] [cursor=pointer]: Product Import
+            - button "Product Settings" [ref=e46] [cursor=pointer]: Product Settings
+            - button "Weight Management" [ref=e48] [cursor=pointer]: Weight Management
+            - button "Product Barcode Management" [ref=e50] [cursor=pointer]: Product Barcode Management
+            - button "Product Barcode Printing" [ref=e52] [cursor=pointer]: Product Barcode Printing
+            - button "Rate Management" [ref=e54] [cursor=pointer]: Rate Management
+        - generic [ref=e56]:
+          - button "Quotation & Purchase" [ref=e57] [cursor=pointer]:
+            - img [ref=e58]
+            - generic [ref=e60]: Quotation & Purchase
+            - img [ref=e61]
+          - generic:
+            - button "Quotation Management" [ref=e63] [cursor=pointer]: Quotation Management
+            - button "Purchase Management" [ref=e65] [cursor=pointer]: Purchase Management
+            - button "Purchase Return" [ref=e67] [cursor=pointer]: Purchase Return
+        - generic [ref=e69]:
+          - button "Stock Management" [ref=e70] [cursor=pointer]:
+            - img [ref=e71]
+            - generic [ref=e76]: Stock Management
+            - img [ref=e77]
+          - generic:
+            - button "Stocks" [ref=e79] [cursor=pointer]: Stocks
+            - button "Mark Dead Stock" [ref=e81] [cursor=pointer]: Mark Dead Stock
+        - generic [ref=e83]:
+          - button "Order Management" [ref=e84] [cursor=pointer]:
+            - img [ref=e85]
+            - generic [ref=e87]: Order Management
+            - img [ref=e88]
+          - generic:
+            - button "Orders" [ref=e90] [cursor=pointer]: Orders
+            - button "Order Status Scanner" [ref=e92] [cursor=pointer]: Order Status Scanner
+            - button "Scan to Pack" [ref=e94] [cursor=pointer]: Scan to Pack
+            - button "Exchange" [ref=e96] [cursor=pointer]: Exchange
+            - button "Return" [ref=e98] [cursor=pointer]: Return
+            - button "Customer" [ref=e100] [cursor=pointer]: Customer
+        - generic [ref=e102]:
+          - button "School POS" [ref=e103] [cursor=pointer]:
+            - img [ref=e104]
+            - generic [ref=e106]: School POS
+            - img [ref=e107]
+          - generic:
+            - button "Stock Allotment" [ref=e109] [cursor=pointer]: Stock Allotment
+            - button "Returned Stock" [ref=e111] [cursor=pointer]: Returned Stock
+            - button "Pos Orders" [ref=e113] [cursor=pointer]: Pos Orders
+            - button "Pos Sale" [ref=e115] [cursor=pointer]: Pos Sale
+            - button "Pos Exchange" [ref=e117] [cursor=pointer]: Pos Exchange
+            - button "Pos Return" [ref=e119] [cursor=pointer]: Pos Return
+        - button "Classroom Delivery Scan" [ref=e122] [cursor=pointer]:
+          - img [ref=e123]
+          - generic [ref=e125]: Classroom Delivery Scan
+        - button "User Management" [ref=e127] [cursor=pointer]:
+          - img [ref=e128]
+          - generic [ref=e130]: User Management
+        - generic [ref=e131]:
+          - button "Reports" [ref=e132] [cursor=pointer]:
+            - img [ref=e133]
+            - generic [ref=e135]: Reports
+            - img [ref=e136]
+          - generic:
+            - generic [ref=e138]:
+              - button "Stocks" [ref=e139] [cursor=pointer]:
+                - generic [ref=e141]: Stocks
+                - img [ref=e142]
+              - generic:
+                - button "Sub Store Stock Report" [ref=e144] [cursor=pointer]: Sub Store Stock Report
+                - button "Main Store Stock Report" [ref=e146] [cursor=pointer]: Main Store Stock Report
+                - button "Category Wise Report" [ref=e148] [cursor=pointer]: Category Wise Report
+                - button "Stock Allotment Report" [ref=e150] [cursor=pointer]: Stock Allotment Report
+            - generic [ref=e152]:
+              - button "Sales" [ref=e153] [cursor=pointer]:
+                - generic [ref=e155]: Sales
+                - img [ref=e156]
+              - generic:
+                - button "Sales Report" [ref=e158] [cursor=pointer]: Sales Report
+                - button "Sales By Customer" [ref=e160] [cursor=pointer]: Sales By Customer
+                - button "Sales By Product" [ref=e162] [cursor=pointer]: Sales By Product
+                - button "Sales By Student" [ref=e164] [cursor=pointer]: Sales By Student
+                - button "Online Payment Report" [ref=e166] [cursor=pointer]: Online Payment Report
+                - button "Status Wise Order Report" [ref=e168] [cursor=pointer]: Status Wise Order Report
+                - button "Classroom Delivery Report" [ref=e170] [cursor=pointer]: Classroom Delivery Report
+                - button "Exchange Report" [ref=e172] [cursor=pointer]: Exchange Report
+                - button "Return Report" [ref=e174] [cursor=pointer]: Return Report
+                - button "Collect Order Report" [ref=e176] [cursor=pointer]: Collect Order Report
+                - button "Cancel Order Report" [ref=e178] [cursor=pointer]: Cancel Order Report
+                - button "Coupon Report" [ref=e180] [cursor=pointer]: Coupon Report
+                - button "Retail Coupon Report" [ref=e182] [cursor=pointer]: Retail Coupon Report
+                - button "Kit Report" [ref=e184] [cursor=pointer]: Kit Report
+                - button "Retail Collection Report" [ref=e186] [cursor=pointer]: Retail Collection Report
+            - generic [ref=e188]:
+              - button "POS Reports" [ref=e189] [cursor=pointer]:
+                - generic [ref=e191]: POS Reports
+                - img [ref=e192]
+              - generic:
+                - button "Pos Sales Report" [ref=e194] [cursor=pointer]: Pos Sales Report
+                - button "Pos Sales by Customer" [ref=e196] [cursor=pointer]: Pos Sales by Customer
+                - button "Pos Sales by Product" [ref=e198] [cursor=pointer]: Pos Sales by Product
+                - button "Pos Sales by Student" [ref=e200] [cursor=pointer]: Pos Sales by Student
+                - button "Pos Exchange Report" [ref=e202] [cursor=pointer]: Pos Exchange Report
+                - button "Pos Return Report" [ref=e204] [cursor=pointer]: Pos Return Report
+                - button "Pos Collect Order Report" [ref=e206] [cursor=pointer]: Pos Collect Order Report
+                - button "Pos Cancel Order Report" [ref=e208] [cursor=pointer]: Pos Cancel Order Report
+                - button "Pos Kit Report" [ref=e210] [cursor=pointer]: Pos Kit Report
+                - button "Book Summary Report" [ref=e212] [cursor=pointer]: Book Summary Report
+                - button "Book Summary Detail Report" [ref=e214] [cursor=pointer]: Book Summary Detail Report
+                - button "Billed But Not Delivered Report Student Wise" [ref=e216] [cursor=pointer]: Billed But Not Delivered Report Student Wise
+                - button "Billed But Not Delivered Item Wise" [ref=e218] [cursor=pointer]: Billed But Not Delivered Item Wise
+                - button "Billed And Delivered Report Student Wise" [ref=e220] [cursor=pointer]: Billed And Delivered Report Student Wise
+        - generic [ref=e222]:
+          - button "Settings" [ref=e223] [cursor=pointer]:
+            - img [ref=e224]
+            - generic [ref=e226]: Settings
+            - img [ref=e227]
+          - generic:
+            - button "Order Settings" [ref=e229] [cursor=pointer]: Order Settings
+            - button "Discount Coupon" [ref=e231] [cursor=pointer]: Discount Coupon
+            - button "Email Settings" [ref=e233] [cursor=pointer]: Email Settings
+            - button "Delivery Partner" [ref=e235] [cursor=pointer]: Delivery Partner
+            - button "Supplier" [ref=e237] [cursor=pointer]: Supplier
+        - button "Customer Support" [ref=e240] [cursor=pointer]:
+          - img [ref=e241]
+          - generic [ref=e243]: Customer Support
+        - button "Retail Sale" [ref=e245] [cursor=pointer]:
+          - img [ref=e246]
+          - generic [ref=e248]: Retail Sale
+        - button "Retail Cash Counter" [ref=e250] [cursor=pointer]:
+          - img [ref=e251]
+          - generic [ref=e253]: Retail Cash Counter
+        - button "Retail Return" [ref=e255] [cursor=pointer]:
+          - img [ref=e256]
+          - generic [ref=e258]: Retail Return
+    - generic [ref=e259]:
+      - generic [ref=e261]:
+        - img [ref=e263] [cursor=pointer]
+        - button "Avatar Store Admin ajay@store.com" [ref=e266] [cursor=pointer]:
+          - generic [ref=e267]:
+            - img "Avatar" [ref=e268]
+            - generic [ref=e269]:
+              - generic [ref=e270]: Store Admin
+              - generic [ref=e272]: ajay@store.com
+            - img [ref=e273]
+      - main [ref=e275]:
+        - region "Notifications alt+T"
+        - generic [ref=e276]:
+          - generic [ref=e280]:
+            - img [ref=e282] [cursor=pointer]
+            - generic [ref=e286]:
+              - heading "Add Product" [level=1] [ref=e287]
+              - list [ref=e289]:
+                - listitem [ref=e290]:
+                  - button "Home" [ref=e291] [cursor=pointer]
+                - listitem [ref=e292]:
+                  - img [ref=e293]
+                - listitem [ref=e295]:
+                  - button "Product Management" [ref=e296]
+                - listitem [ref=e297]:
+                  - img [ref=e298]
+                - listitem [ref=e300]:
+                  - button "Product" [ref=e301] [cursor=pointer]
+                - listitem [ref=e302]:
+                  - img [ref=e303]
+                - listitem [ref=e305]:
+                  - button "Add Product" [ref=e306]
+          - generic [ref=e307]:
+            - generic [ref=e308]:
+              - generic [ref=e309]:
+                - generic [ref=e311]:
+                  - heading "Basic Details" [level=3] [ref=e312]
+                  - generic [ref=e313]:
+                    - generic [ref=e314]: Product Name *
+                    - textbox "Enter Product Name" [ref=e317]: Uniform
+                    - generic [ref=e318]:
+                      - generic [ref=e319]: Maximum 50 characters
+                      - generic [ref=e320]: 7/50
+                  - generic [ref=e321]:
+                    - generic [ref=e322]: Category *
+                    - generic [ref=e324] [cursor=pointer]:
+                      - generic [ref=e325]: Uniform
+                      - img [ref=e326]
+                  - generic [ref=e329]:
+                    - generic [ref=e330]: Description *
+                    - generic [ref=e331]:
+                      - generic [ref=e333]:
+                        - generic [ref=e334]:
+                          - generic [ref=e336]:
+                            - button "Normal" [ref=e337] [cursor=pointer]:
+                              - text: Normal
+                              - img [ref=e338]
+                            - text: Heading 1 Heading 2 Normal
+                          - generic [ref=e341]:
+                            - button [ref=e342] [cursor=pointer]:
+                              - img [ref=e343]
+                            - button [ref=e346] [cursor=pointer]:
+                              - img [ref=e347]
+                            - button [ref=e349] [cursor=pointer]:
+                              - img [ref=e350]
+                          - generic [ref=e353]:
+                            - button [ref=e354] [cursor=pointer]:
+                              - img [ref=e355]
+                            - button [ref=e359] [cursor=pointer]:
+                              - img [ref=e360]
+                          - button [ref=e363] [cursor=pointer]:
+                            - img [ref=e364]
+                          - button [ref=e366] [cursor=pointer]:
+                            - img [ref=e367]
+                        - generic [ref=e372]:
+                          - paragraph [ref=e374]: Uniform
+                          - text: "Visit URL: EditRemove"
+                      - generic [ref=e376]: 7/1000 characters
+                  - generic [ref=e377] [cursor=pointer]:
+                    - generic [ref=e379]:
+                      - img [ref=e380]
+                      - generic [ref=e383]: Add Product Images
+                    - generic [ref=e384]: "Allowed formats: PDF, JPG, JPEG, PNG, GIF, BMP, SVG"
+                - generic [ref=e387]:
+                  - generic [ref=e388]:
+                    - generic [ref=e389]: Brand *
+                    - generic [ref=e391] [cursor=pointer]:
+                      - generic [ref=e392]: NIMS
+                      - img [ref=e393]
+                  - generic [ref=e396]:
+                    - generic [ref=e397]: Item Type *
+                    - generic [ref=e399] [cursor=pointer]:
+                      - generic [ref=e400]: SHIRT
+                      - img [ref=e401]
+                  - generic [ref=e404]:
+                    - generic [ref=e405]: Item Size *
+                    - button "10" [ref=e407]:
+                      - generic [ref=e409]: "10"
+                  - generic [ref=e410]:
+                    - generic [ref=e411]: Product Colors
+                    - generic [ref=e413] [cursor=pointer]:
+                      - generic [ref=e414]: Select Product Color
+                      - img [ref=e415]
+                  - generic [ref=e418]:
+                    - generic [ref=e419]: Gender *
+                    - generic [ref=e420]:
+                      - generic [ref=e421] [cursor=pointer]:
+                        - generic [ref=e422]: Select Gender
+                        - img [ref=e423]
+                      - generic [ref=e426]:
+                        - generic [ref=e428]:
+                          - img
+                          - textbox "Search..." [active] [ref=e429]
+                        - list [ref=e430]:
+                          - listitem [ref=e431] [cursor=pointer]:
+                            - generic [ref=e432]: All
+                          - listitem [ref=e433] [cursor=pointer]:
+                            - generic [ref=e434]: Male
+                          - listitem [ref=e435] [cursor=pointer]:
+                            - generic [ref=e436]: Female
+                  - generic [ref=e437]:
+                    - generic [ref=e438]: Stock Category *
+                    - generic [ref=e440] [cursor=pointer]:
+                      - generic [ref=e441]: Select Stock Category
+                      - img [ref=e442]
+                  - generic [ref=e445]:
+                    - generic [ref=e446]:
+                      - generic [ref=e447]: Grade *
+                      - button "Grade segregation information" [ref=e448] [cursor=pointer]:
+                        - img [ref=e449]
+                    - button "Select Grade" [ref=e452]:
+                      - generic [ref=e454]: Select Grade
+              - generic [ref=e455]:
+                - generic [ref=e457]:
+                  - heading "Product Details" [level=3] [ref=e458]
+                  - generic [ref=e459]:
+                    - generic [ref=e460]: Composition
+                    - generic [ref=e463]:
+                      - generic [ref=e464]:
+                        - generic [ref=e466]:
+                          - button "Normal" [ref=e467] [cursor=pointer]:
+                            - text: Normal
+                            - img [ref=e468]
+                          - text: Heading 1 Heading 2 Normal
+                        - generic [ref=e471]:
+                          - button [ref=e472] [cursor=pointer]:
+                            - img [ref=e473]
+                          - button [ref=e476] [cursor=pointer]:
+                            - img [ref=e477]
+                          - button [ref=e479] [cursor=pointer]:
+                            - img [ref=e480]
+                        - generic [ref=e483]:
+                          - button [ref=e484] [cursor=pointer]:
+                            - img [ref=e485]
+                          - button [ref=e489] [cursor=pointer]:
+                            - img [ref=e490]
+                        - button [ref=e493] [cursor=pointer]:
+                          - img [ref=e494]
+                        - button [ref=e496] [cursor=pointer]:
+                          - img [ref=e497]
+                      - generic [ref=e502]:
+                        - paragraph [ref=e504]
+                        - text: "Visit URL: EditRemove"
+                    - generic [ref=e506]: 0/5000 characters
+                    - paragraph
+                  - generic [ref=e507]:
+                    - generic [ref=e508]: Care & Wash
+                    - generic [ref=e511]:
+                      - generic [ref=e512]:
+                        - generic [ref=e514]:
+                          - button "Normal" [ref=e515] [cursor=pointer]:
+                            - text: Normal
+                            - img [ref=e516]
+                          - text: Heading 1 Heading 2 Normal
+                        - generic [ref=e519]:
+                          - button [ref=e520] [cursor=pointer]:
+                            - img [ref=e521]
+                          - button [ref=e524] [cursor=pointer]:
+                            - img [ref=e525]
+                          - button [ref=e527] [cursor=pointer]:
+                            - img [ref=e528]
+                        - generic [ref=e531]:
+                          - button [ref=e532] [cursor=pointer]:
+                            - img [ref=e533]
+                          - button [ref=e537] [cursor=pointer]:
+                            - img [ref=e538]
+                        - button [ref=e541] [cursor=pointer]:
+                          - img [ref=e542]
+                        - button [ref=e544] [cursor=pointer]:
+                          - img [ref=e545]
+                      - generic [ref=e550]:
+                        - paragraph [ref=e552]
+                        - text: "Visit URL: EditRemove"
+                    - generic [ref=e554]: 0/5000 characters
+                    - paragraph
+                  - generic [ref=e555] [cursor=pointer]:
+                    - generic [ref=e557]:
+                      - img [ref=e558]
+                      - generic [ref=e561]: Add Size Chart Images
+                    - generic [ref=e562]: "Allowed formats: PDF, JPG, JPEG, PNG, GIF, BMP, SVG"
+                  - generic [ref=e564]:
+                    - generic [ref=e565]: Product Video URL
+                    - textbox "Paste Product Video URL here" [ref=e568]
+                - generic [ref=e570]:
+                  - heading "Pricing" [level=3] [ref=e571]
+                  - generic [ref=e572]:
+                    - generic [ref=e573]: Purchase Price (AED) *
+                    - spinbutton [ref=e576]
+                  - generic [ref=e577]:
+                    - generic [ref=e578]: Selling Price (AED) *
+                    - spinbutton [ref=e581]
+                  - generic [ref=e582]:
+                    - generic [ref=e583]: Status *
+                    - generic [ref=e585] [cursor=pointer]:
+                      - generic [ref=e586]: Active
+                      - img [ref=e587]
+                  - generic [ref=e590]:
+                    - generic [ref=e591]: Select Institution *
+                    - button "Select Institution" [ref=e593]:
+                      - generic [ref=e595]: Select Institution
+            - generic [ref=e596]:
+              - button "Cancel" [ref=e597] [cursor=pointer]
+              - button "Save" [ref=e598] [cursor=pointer]
+```
